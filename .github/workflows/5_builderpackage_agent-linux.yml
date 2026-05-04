@@ -383,7 +383,7 @@ jobs:
       any_matched: ${{ steps.set-matrix.outputs.any_matched }}
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
